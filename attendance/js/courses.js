@@ -206,3 +206,25 @@ function activatecourse(courseid){
     })
 
 }
+// count active
+let lbtoTotalActive = document.getElementById('lbtoTotalActive')
+firebase.database().ref("Courses").once("value", function(snapshot){
+    let total = 0
+    snapshot.forEach(function(childSnapshot) {
+        let data = childSnapshot.val()
+        if (data.Status == "active")
+        total ++ 
+    })
+    lbtoTotalActive.innerHTML = total
+})
+// count inactive
+let lbtoTotalInactive = document.getElementById('lbtoTotalInactive')
+firebase.database().ref("Courses").once("value", function(snapshot){
+    let total = 0
+    snapshot.forEach(function(childSnapshot) {
+        let data = childSnapshot.val()
+        if (data.Status == "inactive")
+        total ++ 
+    })
+    lbtoTotalInactive.innerHTML = total
+})

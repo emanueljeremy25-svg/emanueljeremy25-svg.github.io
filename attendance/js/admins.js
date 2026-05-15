@@ -135,3 +135,25 @@ function activateadmin(adminid){
     })
 
 }
+// count active
+let lbtoTotalActive = document.getElementById('lbtoTotalActive')
+firebase.database().ref("userDetails").once("value", function(snapshot){
+    let total = 0
+    snapshot.forEach(function(childSnapshot) {
+        let data = childSnapshot.val()
+        if ( data.Status == "active" && data.Role == "Admin")
+        total ++ 
+    })
+    lbtoTotalActive.innerHTML = total
+})
+// count inactive
+let lbtoTotalInactive = document.getElementById('lbtoTotalInactive')
+firebase.database().ref("userDetails").once("value", function(snapshot){
+    let total = 0
+    snapshot.forEach(function(childSnapshot) {
+        let data = childSnapshot.val()
+        if (data.Status == "inactive" && data.Role == "Admin")
+        total ++ 
+    })
+    lbtoTotalInactive.innerHTML = total
+})
