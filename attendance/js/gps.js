@@ -158,3 +158,25 @@ function editVenue(venueCode){
     });
 
 }
+// count active
+let lbtoTotalActiveGps = document.getElementById('lbtoTotalActiveGps')
+firebase.database().ref("GpsVenus").once("value", function(snapshot){
+    let total = 0
+    snapshot.forEach(function(childSnapshot) {
+        let data = childSnapshot.val()
+        if (data.Status == "active")
+        total ++ 
+    })
+    lbtoTotalActiveGps.innerHTML = total
+})
+// count inactive
+let lbtoTotalInactiveGps = document.getElementById('lbtoTotalInactiveGps')
+firebase.database().ref("GpsVenus").once("value", function(snapshot){
+    let total = 0
+    snapshot.forEach(function(childSnapshot) {
+        let data = childSnapshot.val()
+        if (data.Status == "inactive")
+        total ++ 
+    })
+    lbtoTotalInactiveGps.innerHTML = total
+})
