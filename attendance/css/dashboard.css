@@ -50,3 +50,20 @@ input:focus,select:focus {border-color:#1e3a8a; outline:none;}
   .nav {display:flex; flex-direction:row; gap:15px; margin:0;}
   .menu-toggle {display:none;}
 }
+
+#printbtn{
+    float: right;
+    margin-bottom: 20px;
+    background-color: #16a34a;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 15px;
+    font-weight: bold;
+}
+
+#printbtn:hover{
+    background-color: #15803d;
+}
