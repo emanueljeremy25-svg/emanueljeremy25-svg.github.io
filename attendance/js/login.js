@@ -27,16 +27,16 @@ btnlogin.addEventListener("click", () =>{
 				alert("Student logged in ")
 				}else{
 					// active users with no roles
-				alert("No role added connnect with admin")
+				alert("No role added, connnect with admin")
 				}
 
 			}else{
 				// inactive account
-				alert("account blocked connnect with admin")
+				alert("Account blocked, connnect with admin")
 			}
 		})
 		.catch((error) =>{
-			alert(error.messages)
+			alert(error.message)
 			console.log(error)
 			btnlogin.innerHTML = "Log in"
 		})
