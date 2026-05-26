@@ -14,7 +14,7 @@ btncreate.addEventListener('click', () =>{
   		let emailid = txtemail.replace(/\./g, "_dot_").replace(/@/g, "_at_")
   		let status = "active"
   		let timenow = Date.now(); 
-  		let role = "Admin"
+  		let role = "Student"
   		firebase.auth().createUserWithEmailAndPassword(txtemail,txtpass)
   		.then((userCredential) =>{
   			firebase.database().ref('userDetails/' + emailid).set({
