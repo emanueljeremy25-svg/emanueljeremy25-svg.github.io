@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Prayer Request - Calvary Covenant Center | Shalom &amp;  Nazareth</title>
+        <meta name="description" content="Submit a prayer request to Calvary Covenant Center. Our prayer team would be honoured to pray with you. Confidential options available" />
+        <meta name="theme-color" content="#2c4a6e" />
+        <link rel="stylesheet" href="../assets/css/style.css" />
+    </head>
+    <body>
+        <a class="skip-link" href="#main">Skip to content</a>
+
+        <!-- ========== HEADER ========== -->
+        <header class="site-header">
+            <div class="container site-header__inner">
+                <a href="../" class="logo" aria-label="Calvary Covenant Center - home">
+                    <span class="logo__mark" aria-hidden="true">✝</span>
+                    <span>Calvary Covenant Center</span>
+                </a>
+
+                <button class="nav-toggle" aria-expanded="false" aria-controls="primary-nav">
+                    <span class="visually-hidden">Toggle menu</span>
+                    <span class="nav-toggle__bar"></span>
+                    <span class="nav-toggle__bar"></span>
+                    <span class="nav-toggle__bar"></span>
+                </button>
+
+                <nav class="nav" id="primary-nav" aria-label="Primary">
+                    <ul class="nav__list">
+                        <li><a class="nav__link" href="../about/">About</a></li>
+                        <li><a class="nav__link" href="../visit/">Visit</a></li>
+                        <li><a class="nav__link" href="../ministries/">Ministries</a></li>
+                        <li><a class="nav__link" href="../sermons/">Sermons</a></li>
+                        <li><a class="nav__link" href="../events/">Events</a></li>
+                        <li><a class="nav__link" href="../give/index.html">Give</a></li>
+                        <li><a class="nav__link" href="../connect/" aria-current="page">Connect</a></li>
+                    </ul>
+                    <a class="btn btn--primary nav__cta" href="../visit/">Plan Your Visit</a>
+                    <a class="btn btn--whatsapp nav__cta" href="https://whatsapp.com/channel/0029VafLpHMF1YlLxLpggx1W" target="_blank" rel="noopener">
+                        <span style="font-size: 1.1rem;">💬</span> WhatsApp
+                    </a>
+                </nav>
+            </div>
+        </header> 
+
+        <!-- ========== HERO ========== -->
+        <section class="hero" style="min-height: 40vh;">
+            <div>
+                <h1 class="hero__title">Prayer Request</h1>
+                <p class="hero__subtitle">
+                    Let us stand with you in prayer. You are not alone.
+                </p>
+            </div>
+        </section> 
+
+        <!-- ========== MAIN ========== -->
+        <main id="main">
+            <section class="section">
+                <div class="container" style="max-width: 720px;">
+
+                    <h2>Submit a prayer request</h2>
+                    <p class="lead">
+                        Our prayer team would count it a priviledge to pray with you. Fill in the form
+                        below - you can choose whether your request is shared with the prayer team or 
+                        kept confidential with the pastor only.
+                    </p>
+
+                    <div class="callout">
+                        <h3>Your privacy matters</h3>
+                        <p style="margin-bottom: 0;">
+                            You may submit anonymously if you prefer. We will never share your request
+                            publicly or with anyone outside the prayer team without your permission.
+                        </p>
+                    </div>
+
+                    <!--
+                    
+                    
+                    -->
+                    <form class="form mt-lg" action="#" method="POST" novalidate>
+                        <!-- Honeypot spam trap (hidden from users, bot fill it) -->
+                        <div class="visually-hidden" aria-hidden="true">
+                            <label for="prayer-website">Leave this empty</label>
+                            <input type="text" id="prayer-website" name="website" tabindex="-1" autocomplete="off" />
+                        </div> 
+
+                        <div class="form__group">
+                            <label class="form__label" for="prayer-name">Your name</label>
+                            <input
+                              class="form__input"
+                              type="text"
+                              id="prayer-name"
+                              name="name"
+                              autocomplete="name"
+                              placeholder="e.g. Grace Mwende"
+                            />
+                            <p class="form__hint">Optional - leave blank to submit anonymously.</p>  
+                        </div>
+
+                        <div class="form__group">
+                            <label class="form__label" for="prayer-email">Email or phone (for follow-up)</label>
+                            <input 
+                              class="form__input"
+                              type="text"
+                              id="prayer-email"
+                              name="contact"
+                              autocomplete="email"
+                              placeholder="e.g. gracemwende@example.com or +254 7xx xxx xxx"
+                            />
+                            <p class="form__hint">Optional - only if you would like us to follow up.</p>  
+                        </div>
+
+                        <div class="form__group">
+                            <label class="form__label" for="prayer-request">Your prayer request <span aria-hidden="true">*</span></label>
+                            <textarea
+                              class="form__textarea"
+                              id="prayer-request"
+                              name="request"
+                              required
+                              placeholder="Share what is on your heart.."
+                            ></textarea>  
+                        </div>
+
+                        <div class="form__group">
+                            <fieldset style="border: 0; padding: 0; margin: 0;">
+                                <legend class="form__label" style="margin-bottom: 0.5rem;">Who should see this request?</legend>
+
+                                <label style="display: flex; align-items: flex-start; gap: 0.5rem; margin-bottom: 0.5rem; cursor: pointer;">
+                                    <input type="radio" name="privacy" value="prayer-team" checked style="margin-top: 0.3rem;" />
+                                    <span>
+                                        <strong>Prayer team</strong><br />
+                                        <span style="color: var(--color-text-muted); font-size: 0.9rem;">
+                                            Shared with our prayer team so they can intercede for you.
+                                        </span>
+                                    </span>
+                                </label>
+
+                                <label style="display: flex; align-items: flex-start; gap: 0.5rem; margin-bottom: 0.5rem; cursor: pointer;">
+                                    <input type="radio" name="privacy" value="pastor-only" style="margin-top: 0.3rem;" />
+                                    <span>
+                                        <strong>Pastor only</strong><br />
+                                        <span style="color: var(--color-text-muted); font-size: 0.9rem;">
+                                            Kept confidential - seen only by Pastor Jeremy.
+                                        </span>
+                                    </span>
+                                </label>
+
+                                <label style="display: flex; align-items: flex-start; gap: 0.5rem; margin-bottom: 0.5rem; cursor: pointer;">
+                                    <input type="radio" name="privacy" value="anonymous" style="margin-top: 0.3rem;" />
+                                    <span>
+                                        <strong>Anonymous</strong><br />
+                                        <span style="color: var(--color-text-muted); font-size: 0.9rem;">
+                                            Shared with the prayer team but without your name attached.
+                                        </span>
+                                    </span>
+                                </label>
+                            </fieldset>
+                        </div>
+
+                        <div class="form__group">
+                            <button type="submit" class="btn btn--primary btn--block">Send Prayer Request</button>
+                        </div>
+
+                        <p class="form__hint text-center" style="margin-top: var(--space-sm);">
+                            We take your privacy seriously. Your request will never be shared publicly
+                            without your permission. See our <a href="../privacy.html">Privacy Policy</a>
+                        </p>
+                    </form>
+
+                    <!-- Alternative contact -->
+                    <div class="callout mt-lg">
+                        <h3>Prefer to call?</h3>
+                        <p style="margin-bottom: 0;">
+                            You can reach us directly at
+                            <a href="tel:+254728237207"><strong>+254 728 237 207</strong></a>
+                            we would be glad to pray with you over the phone.
+                        </p>
+                    </div> 
+
+                    <!-- Back to connect hub -->
+                    <P class="text-center mt-lg">
+                        <a href="../connect/">Back to Connect</a>
+                    </P>
+
+                </div>
+            </section>
+        </main> 
+
+        <!-- ========= FOOTER ========= -->
+        <footer class="site-footer">
+            <div class="container">
+                <div class="footer-grid">
+                    <div class="footer-col">
+                        <h4>Calvary Covenant Center</h4>
+                        <p><strong>Shalom</strong><br />Syunguni Market<br />Makueni County, Kenya</p>
+                        <p><strong>Nazareth</strong><br />Ndivuni Market<br />Makueni County, Kenya</p>
+                        <p><a href="tel:+254728237207">+254 728 237 207</a></p>
+                    </div>
+                    <div class="footer-col">
+                        <h4>Quick Links</h4>
+                        <ul>
+                            <li><a href="../visit/">Plan a Visit</a></li>
+                            <li><a href="../sermons/">Sermons</a></li>
+                            <li><a href="../events/">Events</a></li>
+                            <li><a href="../give/index.html">Give</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-col">
+                        <h4>Connect</h4>
+                        <ul>
+                            <li><a href="../connect/prayer.html">Prayer Request</a></li>
+                            <li><a href="../connect/volunteer.html">Volunteer</a></li>
+                            <li><a href="../connect/newsletter.html">Newsletter</a></li>
+                            <li><a href="../connect/contact.html">Contact</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-col">
+                        <h4>Members</h4>
+                        <ul>
+                            <li><a href="#" aria-disabled="true">Member Login (coming soon)</a></li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="footer-bottom">
+                    <span>&copy; <span data-year>2026</span> Calvary Covenant Center - Shalom &amp; Nazareth. All rights reserved.</span>
+                    <span><a href="../privacy.html">Privacy Policy</a></span>
+                </div>
+            </div>
+        </footer>
+        
+        <script src="../assets/js/main.js"></script>
+    </body>
+</html>

@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Event Registration - Calvary Covenant Center</title>
+        <link rel="stylesheet" href="../assets/css/style.css" />
+    </head>
+    <body>
+        <a class="skip-link" href="#main">Skip to content</a>
+
+        <header class="site-header">
+            <div class="container site-header__inner">
+                <a href="../index.html" class="logo"><span class="logo__mark">✝</span><span>Calvary Covenant Center</span></a>
+                <button class="nav-toggle" aria-expanded="false" aria-controls="primary-nav">
+                    <span class="visually-hidden">Toggle menu</span>
+                    <span class="nav-toggle__bar"></span>
+                    <span class="nav-toggle__bar"></span>
+                    <span class="nav-toggle__bar"></span>
+                </button>
+                <nav class="nav" id="primary-nav" aria-label="Primary">
+                    <ul class="nav__list">
+                        <li><a class="nav__link" href="../about/index.html">About</a></li>
+                        <li><a class="nav__link" href="../visit/index.html">Visit</a></li>
+                        <li><a class="nav__link" href="../ministries/index.html">Ministries</a></li>
+                        <li><a class="nav__link" href="../sermons/index.html">Sermons</a></li>
+                        <li><a class="nav__link" href="../events/index.html" aria-current="page">Events</a></li>
+                        <li><a class="nav__link" href="../give/index.html">Give</a></li>
+                        <li><a class="nav__link" href="../connect/index.html">Connect</a></li>
+                    </ul>
+                    <a class="btn btn--primary nav__cta" href="../visit/index.html">Plan Your Visit</a>
+                    <a class="btn btn--whatsapp nav__cta" href="https://whatsapp.com/channel/0029VafLpHMF1YlLxLpggx1W" target="_blank" rel="noopener">
+                        <span style="font-size: 1.1rem;">💬</span> WhatsApp
+                    </a>
+                </nav>
+            </div>
+        </header>
+
+        <section class="hero" style="min-height: 35vh;">
+            <div>
+                <h1 class="hero__title">Event Registration</h1>
+                <p class="hero__subtitle">Let us know you're coming!</p>
+            </div>
+        </section>
+
+        <main id="main">
+            <section class="section">
+                <div class="container" style="max-width: 720px;">
+
+                    <h2>Register for an Event</h2>
+                    <p class="lead">
+                        Please fill out the form below to register for our upcoming events. This helps us plan and prepare for you.
+                    </p>
+
+                    <!--
+                       FORM HANDLER NOTE:
+                       Replace action="#" with your Netify Form or Formspree endpoint when ready.
+                    -->
+                <form class="form mt-lg" action="#" method="POST" novalidate>
+                    <!-- Honeypot spam trap -->
+                    <div class="visually-hidden" aria-hidden="true">
+                        <label for="event-website">Leave this empty</label>
+                        <input type="text" id="event-website" name="website" tabindex="-1" autocomplete="off" />
+                    </div> 
+
+                    <div class="form__group">
+                        <label class="form__label" for="event-name">Which event are you registering for? <span aria-hidden="true">*</span></label>
+                        <select class="form__select" id="event-name" name="event" required>
+                            <option value="">- Select an event -</option>
+                            <option value="potluck">Community Potluck &amp; Fellowship</option>
+                            <option value="youth-outreach">Youth Outreach Event</option>
+                            <!-- Add more event options here as you create them -->
+                        </select>
+                    </div>
+
+                    <div class="form__group">
+                        <label class="form__label" for="reg-name">Your full name <span aria-hidden="true">*</span></label>
+                        <input class="form__input" type="text" id="reg-name" name="name" autocomplete="name" required placeholder="e.g. Grace Mwende" />
+                    </div>
+
+                    <div class="form__group">
+                        <label class="form__label" for="reg-phone">Phone number <span aria-hidden="true">*</span></label>
+                        <input class="form__input" type="tel" id="reg-phone" name="phone" autocomplete="tel" required placeholder="e.g. +254 7xx xxx xxx" />
+                    </div>
+
+                    <div class="form__group">
+                        <label class="form__label" for="reg-email">Email</label>
+                        <input class="form__input" type="email" id="reg-email" name="email" autocomplete="email" placeholder="e.g. gracemwende@example.com" />
+                        <p class="form__hint">Optional - if you have one.</p>
+                    </div>
+
+                    <div class="form__group">
+                        <label class="form__label" for="reg-message">Any questions or special requests?</label>
+                        <textarea class="form__textarea" id="reg-message" name="message" style="min-height: 100px;" placeholder="Optional"></textarea>
+                    </div>
+
+                    <div class="form__group">
+                        <button type="submit" class="btn btn--primary btn-block">Submit Registration</button>
+                    </div>
+                </form>       
+
+                <p class="text-center mt-lg">
+                    <a href="index.html">Back to Events</a>
+                </p>
+
+                </div>
+            </section>
+        </main>
+
+        <footer class="site-footer">
+            <div class="container">
+                <div class="footer-bottom" style="padding-top: 0; border: 0;">
+                    <span>&copy; <span data-year>2026</span> Calvary Covenant Center - Shalom &amp; Nazareth. All rights reserved.</span>
+                    <span><a href="../privacy.html">Privacy Policy</a></span>
+                </div>
+            </div>
+        </footer>
+
+        <script src="../assets/js/main.js"></script>
+    </body>
+</html>

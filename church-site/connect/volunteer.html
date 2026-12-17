@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Volunteer - Calvary Covenant Center | Shalom &amp; Nazareth</title>
+        <meta name="description" content="Sign up to serve at Calvary Covenant. Find a place to use your gifts - children's ministry, youth, worship, prayer, ushering and more." />
+        <meta name="theme-color" content="#2c4a6e" />
+        <link rel="stylesheet" href="../assets/css/style.css" />
+    </head>
+    <body>
+        <a class="skip-link" href="#main">Skip to content</a>
+
+        <!-- =========== HEADER =========== -->
+        <header class="site-header">
+            <div class="container site-header__inner">
+                <a href="../" class="logo" aria-label="Calvary Covenant Center - home">
+                    <span class="logo__mark" aria-hidden="true">✝</span>
+                    <span>Calvary Covenant Center</span>
+                </a>
+
+                <button class="nav-toggle" aria-expanded="false" aria-controls="primary-nav">
+                    <span class="visually-hidden">Toggle menu</span>
+                    <span class="nav-toggle__bar"></span>
+                    <span class="nav-toggle__bar"></span>
+                    <span class="nav-toggle__bar"></span>
+                </button>
+
+                <nav class="nav" id="primary-nav" aria-label="Primary">
+                    <ul class="nav__list">
+                        <li><a class="nav__link" href="../about/">About</a></li>
+                        <li><a class="nav__link" href="../visit/">Visit</a></li>
+                        <li><a class="nav__link" href="../ministries/">Ministries</a></li>
+                        <li><a class="nav__link" href="../sermons/">Sermons</a></li>
+                        <li><a class="nav__link" href="../events/">Events</a></li>
+                        <li><a class="nav__link" href="../give/index.html">Give</a></li>
+                        <li><a class="nav__link" href="../connect/" aria-current="page">Connect</a></li>
+                    </ul>
+                    <a class="btn btn--primary nav__cta" href="../visit/">Plan Your Visit</a>
+                    <a class="btn btn--whatsapp nav__cta" href="https://whatsapp.com/channel/0029VafLpHMF1YlLxLpggx1W" target="_blank" rel="noopener">
+                        <span style="font-size: 1.1rem;">💬</span> WhatsApp
+                    </a>
+                </nav>
+            </div>
+        </header> 
+
+        <!-- =========== HERO =========== -->
+        <section class="hero" style="min-height: 40vh;">
+            <div>
+                <h1 class="hero__title">Volunteer</h1>
+                <p class="hero__subtitle">
+                    Use your gifts to serve God and his people. There is a place for you.
+                </p>
+            </div>
+        </section> 
+
+        <!-- ========== MAIN =========== -->
+        <main id="main">
+            <section class="section">
+                <div class="container" style="max-width: 720px;">
+
+                    <h2>Serve with us</h2>
+                    <p class="lead">
+                        At Calvary Covenant Center, every member is a minister. Whether you love
+                        working with children, leading worship, praying with others, or welcoming
+                        visitors - there is a place for your gifts. Fill in the form below and we
+                        will get in touch.
+                    </p>
+
+                    <div class="callout">
+                        <h3>Ministry areas</h3>
+                        <p>Here are some of the ways you can serve - you can pick one or more on the form:</p>
+                        <ul style="margin-bottom: 0;">
+                            <li><strong>Children's ministry</strong> - Sunday School teaching and helpers</li>
+                            <li><strong>Youth ministry</strong> - mentoring, youth practice, events</li>
+                            <li><strong>Worship team</strong> - praise &amp; worship, instruments, vocals</li>
+                            <li><strong>Prayer team</strong> - intercessory prayer, Kesha, prayer follow-up</li>
+                            <li><strong>Ushering &amp; hospitality</strong> - welcoming visitors, seating, logistics</li>
+                            <li><strong>Media &amp; sound</strong> - audio, projection, live stream</li>
+                            <li><strong>Outreach</strong> - community service, missions, evangelism</li>
+                            <li><strong>Administration</strong> - office help, event planning, follow-up</li>
+                        </ul>
+                    </div>
+
+                    <!--
+                    ============================================================
+                    -->
+                    <form class="form mt-lg" action="#" method="POST" novalidate>
+                        <!-- Honeypot spam trap -->
+                        <div class="visually-hidden" aria-hidden="true">
+                            <label for="volunteer-website">Leave this empty</label>
+                            <input type="text" id="volunteer-website" name="website" tabindex="1" autocomplete="off" />
+                        </div> 
+
+                        <div class="form__group">
+                            <label class="form__label" for="volunteer-name">Full name <span aria-hidden="true">*</span></label>
+                            <input
+                              class="form__input"
+                              type="text"
+                              id="volunteer-name"
+                              name="name"
+                              autocomplete="name"
+                              required
+                              placeholder="e.g. Grace Mwende"
+                            />  
+                        </div>
+
+                        <div class="form__group">
+                            <label class="form__label" for="volunteer-phone">Phone number <span aria-hidden="true">*</span></label>
+                            <input
+                              class="form__input"
+                              type="tel"
+                              id="volunteer-phone"
+                              name="phone"
+                              autocomplete="tel"
+                              required
+                              placeholder="e.g. +254 7xx xxx xxx"
+                            />  
+                        </div>
+
+                        <div class="form__group">
+                            <label class="form__label" for="volunteer-email">Email</label>
+                            <input
+                              class="form__input"
+                              type="email"
+                              id="volunteer-email"
+                              name="email"
+                              autocomplete="email"
+                              placeholder="e.g. gracemwende@gmail.com"
+                            />
+                            <p class="form__hint">Optional - if you have one.</p>  
+                        </div>
+
+                        <div class="form__group">
+                            <fieldset style="border: 0; padding: 0; margin: 0;">
+                                <legend class="form__label" style="margin-bottom: 0.5rem;">
+                                    Where would you like to serve? <span aria-hidden="true">*</span>
+                                </legend>
+                                <p class="form__hint" style="margin-bottom: 0.75rem;">Pick as many as you like.</p>
+
+                                <label style="display: flex; align-items: center; gap: 0.5rem; margin-bottom: 0.5rem; cursor: pointer;">
+                                    <input type="checkbox" name="areas" value="children" />
+                                    <span>Children's ministry</span>
+                                </label>
+                                <label style="display: flex; align-items: center; gap: 0.5rem; margin-bottom: 0.5rem; cursor: pointer;">
+                                    <input type="checkbox" name="areas" value="youth" />
+                                    <span>Youth ministry</span>
+                                </label>
+                                <label style="display: flex; align-items: center; gap: 0.5rem; margin-bottom: 0.5rem; cursor: pointer;">
+                                    <input type="checkbox" name="areas" value="worship" />
+                                    <span>Worship team</span>
+                                </label>
+                                <label style="display: flex; align-items: center; gap: 0.5rem; margin-bottom: 0.5rem; cursor: pointer;">
+                                    <input type="checkbox" name="areas" value="prayer" />
+                                    <span>Prayer team</span>
+                                </label>
+                                <label style="display: flex; align-items: center; gap: 0.5rem; margin-bottom: 0.5rem; cursor: pointer;">
+                                    <input type="checkbox" name="areas" value="ushering" />
+                                    <span>Ushering &amp; hospitality</span>
+                                </label>
+                                <label style="display: flex; align-items: center; gap: 0.5rem; margin-bottom: 0.5rem; cursor: pointer;">
+                                    <input type="checkbox" name="areas" value="media" />
+                                    <span>Media &amp; sound</span>
+                                </label>
+                                <label style="display: flex; align-items: center; gap: 0.5rem; margin-bottom: 0.5rem; cursor: pointer;">
+                                    <input type="checkbox" name="areas" value="outreach" />
+                                    <span>Outreach &amp; missions</span>
+                                </label>
+                                <label style="display: flex; align-items: center; gap: 0.5rem; margin-bottom: 0.5rem; cursor: pointer;">
+                                    <input type="checkbox" name="areas" value="admin" />
+                                    <span>Administration</span>
+                                </label>
+                                <label style="display: flex; align-items: center; gap: 0.5rem; cursor: pointer;">
+                                    <input type="checkbox" name="areas" value="wherever" />
+                                    <span>Wherever I'm needed</span>
+                                </label>
+                            </fieldset>
+                        </div>
+
+                        <div class="form__group">
+                            <label class="form__label" for="volunteer-availability">When are you available?</label>
+                            <select class="form__select" id="volunteer-availability" name="availability">
+                                <option value="">- Select -</option>
+                                <option value="sundays">Sundays only</option>
+                                <option value="weekdays">Weekdays only</option>
+                                <option value="weekends">Weekends (Sat &amp; Sun)</option>
+                                <option value="flexible">Flexible - anytime</option>
+                                <option value="occasional">Occasionally / special events</option>
+                            </select>
+                        </div>
+
+                        <div class="form__group">
+                            <label class="form__label" for="volunteer-skills">Skills or experience (optional)</label>
+                            <textarea
+                              class="form__textarea"
+                              id="volunteer-skills"
+                              name="skills"
+                              placeholder="e.g. I play guitar, I have taught Sunday School before, I can run sound..."
+                            ></textarea>  
+                        </div>
+
+                        <div class="form__group">
+                            <label class="form__label" for="volunteer-message">Anything else you'd like us to know?</label>
+                            <textarea
+                              class="form__textarea"
+                              id="volunteer-message"
+                              name="message"
+                              style="min-height: 100px;"
+                              placeholder="Optional"
+                            ></textarea>  
+                        </div>
+
+                        <div class="form__group">
+                            <button type="submit" class="btn btn--primary btn--block">Sign Me Up to Serve</button>
+                        </div>
+
+                        <p class="form__hint text-center" style="margin-top: var(--space-sm);">
+                            We will get in touch to talk through the next steps. See our
+                            <a href="../privacy.html">Privacy Policy</a>
+                        </p>
+                    </form>
+
+                    <!-- Alternative contact -->
+                    <div class="callout mt-lg">
+                        <h3>Prefer to talk first?</h3>
+                        <p style="margin-bottom: 0;">
+                            Call <a href="tel:+254728237207"><strong>+254 728 237 207</strong></a> - 
+                            we would be glad to chat about where you might serve.
+                        </p>
+                    </div> 
+
+                    <!-- Back to connect hub -->
+                    <p class="text-center mt-lg">
+                        <a href="../connect/">Back to Connect</a>
+                    </p> 
+
+                </div>
+            </section>
+        </main>
+        
+        <!-- ========== FOOTER =========== -->
+        <footer class="site-footer">
+            <div class="container">
+                <div class="footer-grid">
+                    <div class="footer-col">
+                        <h4>Calvary Covenant Center</h4>
+                        <p><strong>Shalom</strong><br />Syunguni Market<br />Makueni County, Kenya</p>
+                        <p><strong>Nazareth</strong><br />Ndivuni Market<br />Makueni County, Kenya</p>
+                        <p><a href="tel:+254728237207">+254 728 237 207</a></p>
+                    </div>
+                    <div class="footer-col">
+                        <h4>Quick Links</h4>
+                        <ul>
+                            <li><a href="../visit/">Plan a Visit</a></li>
+                            <li><a href="../sermons/">Sermons</a></li>
+                            <li><a href="../events/">Events</a></li>
+                            <li><a href="../give/index.html">Give</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-col">
+                        <h4>Connect</h4>
+                        <ul>
+                            <li><a href="../connect/prayer.html">Prayer Request</a></li>
+                            <li><a href="../connect/volunteer.html">Volunteer</a></li>
+                            <li><a href="../connect/newsletter.html">Newsletter</a></li>
+                            <li><a href="../connect/contact.html">Contact</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-col">
+                        <h4>Members</h4>
+                        <ul>
+                            <li><a href="#" aria-disabled="true">Member Login (coming soon)</a></li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="footer-bottom">
+                    <span>&copy; <span data-year>2026</span> Calvary Covenant Center - Shalom &mp; Nazareth. All rights reserved.</span>
+                    <span><a href="../privacy.html">Privacy Policy</a></span>
+                </div>
+            </div>
+        </footer> 
+
+        <script src="../assets/js/main.js"></script>
+    </body>
+</html>
