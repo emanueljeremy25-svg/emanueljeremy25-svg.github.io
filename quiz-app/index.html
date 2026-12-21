@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Quiz</title>
+        <link rel="stylesheet" href="style.css" />
+    </head>
+    <body>
+        <main class="app">
+            <header class="quiz-header">
+                <span id="progress">Question 1 / 5</span>
+                <span id="score">Score: 0</span>
+            </header>
+
+            <section class="card">
+                <h1 id="question-text">Loading...</h1>
+                <div id="answers" class="answers"></div>
+            </section>
+
+            <footer class="quiz-footer">
+                <button id="next-btn" disabled>Next</button>
+            </footer>
+        </main>
+
+        <script src="app.js"></script>
+    </body>
+</html>
