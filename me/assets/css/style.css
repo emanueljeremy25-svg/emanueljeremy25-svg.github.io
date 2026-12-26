@@ -1,0 +1,454 @@
+html, body {
+    overflow-x: hidden;
+    max-width: 100vw;
+    width: 100%;
+}
+
+/* -------------- Theme Tokens --------------- */
+:root {
+    --bg: #f6f7fb;
+    --surface: #ffffff;
+    --text: #16192b;
+    --muted: #5c6178;
+    --accent: #6c5ce7;
+    --accent-soft: #ece9ff;
+    --accent-2: #00b8a9;
+    --border: #e6e8f2;
+    --shadow: 0 12px 32px rgba(22, 25, 43, .08);
+}
+
+html[data-theme="dark"] {
+    --bg: #0e1018;
+    --surface: #171a26;
+    --text: #eef0f8;
+    --muted: #a0a6bd;
+    --accent: #9d8bff;
+    --accent-soft: #241f45;
+    --accent-2: #2fe0cd;
+    --border: #262a3a;
+    --shadow: 0 12px 32px rgba(0, 0, 0, .45);
+}
+
+/* ----------- Base ------------ */
+*,*::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+html { scroll-behavior: smooth; }
+
+body {
+    font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.65;
+    -webkit-font-smoothing: antialiased;
+    overflow-x: hidden;
+    transition: background .3s ease, color .3s ease;
+}
+
+a { color: inherit; text-decoration: none; }
+
+img { max-width: 100%; display: block; }
+
+/* ----------- Navigation ------------ */
+.nav {
+    position: sticky;
+    top: 0;
+    z-index: 50;
+    backdrop-filter: blur(12px);
+    background: color-mix(in srgb, var(--bg) 80%, transparent);
+    border-bottom: 1px solid var(--border);
+}
+
+.nav-inner {
+    max-width: 960px;
+    margin: 0 auto;
+    padding: 14px 24px;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.logo {
+    font-weight: 800;
+    letter-spacing: -.02em;
+    font-size: 1.05rem;
+    background: linear-gradient(135deg, var(--accent), var(--accent-2));
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+    margin-right: auto;
+}
+
+.nav nav {
+    display: flex;
+    gap: 22px;
+    font-size: .9rem;
+    color: var(--muted);
+}
+
+.nav nav a { transition: color .2s; }
+.nav nav a:hover { color: var(--accent); }
+
+.theme-toggle {
+    border: 1px solid var(--border);
+    background: var(--surface);
+    color: var(--text);
+    width: 38px;
+    height: 38px;
+    border-radius: 50%;
+    cursor: pointer;
+    font-size: 1rem;
+    display: grid;
+    place-items: center;
+    transition: transform .2s, border-color .2s;
+}
+.theme-toggle:hover { transform: rotate(-15deg) scale(1.08); border-color: var(--accent); }
+
+/* ---------- Layout ------------ */
+.section {
+    max-width: 960px;
+    margin: 0 auto;
+    padding: 72px 24px;
+}
+
+.eyebrow {
+    font-size: .78rem;
+    font-weight: 700;
+    letter-spacing: .14em;
+    text-transform: uppercase;
+    color: var(--accent);
+    margin-bottom: 12px;
+}
+
+h2 {
+    font-size: clamp(1.5rem, 3vw, 2rem);
+    letter-spacing: -.02em;
+    margin-bottom: 18px;
+}
+
+/* ----------- Hero ------------ */
+.hero {
+    position: relative;
+    max-width: 960px;
+    margin: 0 auto;
+    padding: 96px 24px 80px;
+    display: flex;
+    align-items: center;
+    gap: 56px;
+    flex-wrap: wrap;
+}
+
+.hero::before,
+.hero::after {
+    content: "";
+    position: absolute;
+    border-radius: 50%;
+    filter: blur(70px);
+    opacity: .45;
+    z-index: -1;
+    pointer-events: none;
+}
+.hero::before {
+    width: 340px; height: 340px;
+    background: var(--accent);
+    top: -60px; left: -80px;
+}
+.hero::after {
+    width: 280px; height: 280px;
+    background: var(--accent-2);
+    bottom: -40px; right: -60px;
+    opacity: .3;
+}
+
+.avatar {
+    width: 168px;
+    height: 168px;
+    border-radius: 50%;
+    flex: 0 0 auto;
+    display: grid;
+    place-items: center;
+    font-size: 3.2rem;
+    font-weight: 800;
+    color: #fff;
+    letter-spacing: -.03em;
+    background: linear-gradient(135deg, var(--accent), var(--accent-2));
+    box-shadow: 0 18px 40px -12px color-mix(in srgb, var(--accent) 70%, transparent);
+    border: 4px solid var(--surface);
+    object-fit: cover;
+    object-position: center;
+}
+
+.hero-text { flex: 1 1 340px; min-width: 260px; }
+
+.hero h1 {
+    font-size: clamp(2rem, 5vw, 3rem);
+    line-height: 1.15;
+    letter-spacing: -.03em;
+    margin-bottom: 10px;
+}
+
+.hero h1 span {
+    background: linear-gradient(135deg, var(--accent), var(--accent-2));
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+}
+
+.role {
+    font-size: 1.05rem;
+    font-weight: 600;
+    color: var(--accent);
+    margin-bottom: 16px;
+}
+
+.hero p {
+    color: var(--muted);
+    max-width: 52ch;
+    margin-bottom: 28px;
+}
+
+.buttons { display: flex; gap: 12px; flex-wrap: wrap; }
+
+.btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 12px 22px;
+    border-radius: 999px;
+    font-size: .92rem;
+    font-weight: 600;
+    border: 1px solid transparent;
+    transition: transform .18s ease, box-shadow .18s ease, background .18s;
+}
+.btn:hover { transform: translateY(-2px); }
+
+.btn-primary {
+    background: linear-gradient(135deg, var(--accent), var(--accent-2));
+    color: #fff;
+    box-shadow: 0 10px 24px -8px color-mix(in srgb, var(--accent) 80%, transparent);
+}
+
+.btn-ghost {
+    border-color: var(--border);
+    background: var(--surface);
+    color: var(--text);
+}
+.btn-ghost:hover { border-color: var(--accent); color: var(--accent); }
+
+/* -------------- Cards --------------- */
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 20px;
+}
+
+.card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 18px;
+    padding: 26px 24px;
+    box-shadow: var(--shadow);
+    transition: transform .22s ease, border-color .22s ease;
+}
+.card:hover { transform: translateY(-4px); border-color: var(--accent); }
+
+.card .icon {
+    font-size: 1.6rem;
+    margin-bottom: 12px;
+    display: block;
+}
+
+.card h3 {
+    font-size: 1.02rem;
+    margin-bottom: 8px;
+    letter-spacing: -.01em;
+}
+
+.card p {
+    font-size: .9rem;
+    color: var(--muted);
+}
+
+/* ------------- About text --------------- */
+.about-body {
+    display: grid;
+    grid-template-columns: 1.4fr 1fr;
+    gap: 40px;
+    align-items: start;
+}
+
+.about-body p {
+    color: var(--muted);
+    margin-bottom: 16px;
+}
+
+.facts {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 18px;
+    padding: 24px;
+    box-shadow: var(--shadow);
+}
+
+.facts h3 {
+    font-size: .78rem;
+    letter-spacing: .14em;
+    text-transform: uppercase;
+    color: var(--accent);
+    margin-bottom: 14px;
+}
+
+.facts ul { list-style: none; }
+
+.facts li {
+    display: flex;
+    justify-content: space-between;
+    gap: 16px;
+    padding: 9px 0;
+    font-size: .9rem;
+    border-bottom: 1px dashed var(--border);
+}
+.facts li:last-child { border-bottom: 0; }
+.facts li span:first-child { color: var(--muted); }
+.facts li span:last-child { font-weight: 600; }
+
+/* ------------- Skills -------------- */
+.tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 8px;
+}
+
+.tag {
+    padding: 7px 15px;
+    border-radius: 999px;
+    font-size: .85rem;
+    font-weight: 600;
+    background: var(--accent-soft);
+    color: var(--accent);
+    border: 1px solid transparent;
+    transition: transform .18s ease, border-color .18s;
+}
+.tag:hover { transform: translateY(-2px); border-color: var(--accent); }
+
+/* ------------ Contact ------------- */
+.contact-box {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 22px;
+    padding: 44px 36px;
+    text-align: center;
+    box-shadow: var(--shadow);
+}
+
+.contact-box p {
+    color: var(--muted);
+    max-width: 48ch;
+    margin: 0 auto 26px;
+}
+
+.contact-links {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+/* ----------- Footer ------------- */
+footer {
+    border-top: 1px solid var(--border);
+    padding: 28px 24px 36px;
+    text-align: center;
+    font-size: .85rem;
+    color: var(--muted);
+}
+
+/* ----------- Animations ------------- */
+@keyframes fadeUp {
+    from { opacity: 0; transform: translateY(16px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.hero-text > * { animation: fadeUp .7s ease both; }
+.hero-text > *:nth-child(1) { animation-delay: .05s; }
+.hero-text > *:nth-child(2) { animation-delay: .12s; }
+.hero-text > *:nth-child(3) { animation-delay: .19s; }
+.hero-text > *:nth-child(4) { animation-delay: .26s; }
+
+.avatar { animation: fadeUp .7s ease both; }
+
+@media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after {
+        animation-duration: .001ms !important;
+        transition-duration: .001ms !important;
+        scroll-behavior: auto !important;
+    }
+}
+
+/* ------------ Responsive ------------- */
+@media (max-width: 760px) {
+    /*1. Fix the Navigation - show the links! */
+    .nav-inner {
+        flex-wrap: wrap;
+        justify-content: center;
+        padding: 12px 16px;
+        position: relative;
+    }
+    .logo {
+        width: 100%;
+        text-align: center;
+        margin: 0 0 10px 0;
+    }
+    .theme-toggle {
+        position: absolute;
+        right: 16px;
+        top: 10px;
+    }
+    .nav nav {
+        display: flex; /* This makes the About buttons visible */
+        flex-wrap: wrap;
+        justify-content: center;
+        width: 100%;
+        gap: 15px;
+        font-size: 0.85rem;
+    }
+
+    /* Fix the Hero layout and the weird background circle */
+    .hero {
+        padding: 40px 24px 60px;
+        gap: 24px;
+        text-align: center;
+        justify-content: center;
+    }
+    .hero-text {
+        flex-basis: 100%;
+    }
+    .buttons {
+        justify-content: center;
+    }
+    .hero p {
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    /* Pull the blurry background circles out of the text */
+    .hero::before {
+        width: 200px; height: 200px;
+        top: -20px; left: -50px;
+        opacity: 0.2;
+    }
+    .hero::after {
+        width: 200px; height: 200px;
+        bottom: 20px; right: -50px;
+        opacity: 0.15;
+    }
+
+    /* 3. About section stacking */
+    .about-body {
+        grid-template-columns: 1fr;
+        gap: 28px;
+    }
+    .section {
+        padding: 56px 24px;
+    }
+}
