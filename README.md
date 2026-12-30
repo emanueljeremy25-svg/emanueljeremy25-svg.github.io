@@ -38,7 +38,7 @@ I'm continuously learning, experimenting and improving my technical skills.
 
 I believe in building, making mistakes, learning from them and becoming better with every project.
 
-## Connect
+## 📫 Connect
 
 [GitHub](https://github.com/emanueljeremy25-svg)
 
