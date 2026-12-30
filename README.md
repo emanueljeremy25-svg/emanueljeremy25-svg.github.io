@@ -24,13 +24,13 @@ Explore my background, skills, interests, projects and learning journey.
 
 Some of the projects I've explored and worked on:
 
--**Digital Ecosystem** - A universal digital platform concept.
+- **Digital Ecosystem** - A universal digital platform concept.
 
--**Unit Converter** - A web-based unit conversion application.
+- **Unit Converter** - A web-based unit conversion application.
 
--**Personal Voice Assistant** - A Python-based assistant project.
+- **Personal Voice Assistant** - A Python-based assistant project.
 
--**ClipCarve Cinematics** - Creative eFootball concept artwork.
+- **ClipCarve Cinematics** - Creative eFootball concept artwork.
 
 ## 🎯 My Journey
 
