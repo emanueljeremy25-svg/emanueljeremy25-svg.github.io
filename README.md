@@ -7,7 +7,7 @@ digital solutions.
 
 ## 🌐 My Portfolio
 
-🚀 **[Visit My Live Portfolio](https://emanueljeremy25-svg.github.io/)**
+🚀 **[Visit My Live Portfolio](https://emanueljeremy25-svg.github.io/fun-time/index.html)**
 
 Explore my background, skills, interests, projects and learning journey.
 
@@ -42,8 +42,7 @@ I believe in building, making mistakes, learning from them and becoming better w
 
 [GitHub](https://github.com/emanueljeremy25-svg)
 
-- Portfolio:
-[emanueljeremy25-svg.github.io](https://emanueljeremy25-svg.github.io/)
+[Portfolio](https://emanueljeremy25-svg.github.io/fun-time/index.html)
 
 ---
 ⭐ Thanks for visiting my profile!
