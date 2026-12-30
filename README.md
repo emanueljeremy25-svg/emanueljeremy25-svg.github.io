@@ -40,8 +40,7 @@ I believe in building, making mistakes, learning from them and becoming better w
 
 ## Connect
 
-- Github:
-[@emanueljeremy25-svg](https://github.com/emanueljeremy25-svg)
+[GitHub](https://github.com/emanueljeremy25-svg)
 
 - Portfolio:
 [emanueljeremy25-svg.github.io](https://emanueljeremy25-svg.github.io/)
