@@ -684,11 +684,23 @@ nav {
 .contact-grid {
     display: grid;
     grid-template-columns: 1fr 1fr;
-    gap: 25px;
+    align-items: start;
+    gap: 24px;
+}
+
+.contact-grid .card {
+    height: fit-content;
+    padding: 32px;
+    background: radial-gradient(
+        circle at top right,
+        rgba(105, 160, 255, .09),
+        transparent 45%
+    ),
+    var(--surface);
 }
 
 .contact-item {
-    padding: 17px 0;
+    padding: 16px 0;
     border-bottom: 1px solid var(--border);
 }
 
@@ -701,14 +713,19 @@ nav {
 
 .contact-item strong {
     overflow-wrap: anywhere;
+    font-size: 14px;
 }
 
 .social-links a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
     border: 1px solid var(--border);
     background: var(--surface-2);
-    padding: 10px 16px;
+    padding: 11px 17px;
     border-radius: 10px;
     font-size: 13px;
+    font-weight: 650;
     transition: .3s ease;
 }
 
@@ -717,6 +734,21 @@ nav {
     border-color: var(--primary);
     box-shadow: var(--glow);
     transform: translateY(-3px);
+}
+
+.contact-grid .btn {
+    margin-top: 12px;
+}
+
+@media (max-width: 600px) {
+
+    .contact-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .contact-grid .card {
+        padding: 24px;
+    }
 }
 
 /* ==========
