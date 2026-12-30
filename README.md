@@ -47,4 +47,4 @@ I believe in building, making mistakes, learning from them and becoming better w
 ---
 ⭐ Thanks for visiting my profile!
 
-**Made with curiosity and a passion for technology.**
+*Made with curiosity and a passion for technology.*
