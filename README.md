@@ -38,11 +38,11 @@ I'm continuously learning, experimenting and improving my technical skills.
 
 I believe in building, making mistakes, learning from them and becoming better with every project.
 
-## 📫 Connect
+## 📫 Connect With Me
 
 [GitHub](https://github.com/emanueljeremy25-svg)
 
-[Portfolio](https://emanueljeremy25-svg.github.io/fun-time/index.html)
+My [Portfolio](https://emanueljeremy25-svg.github.io/fun-time/index.html)
 
 ---
 ⭐ Thanks for visiting my profile!
